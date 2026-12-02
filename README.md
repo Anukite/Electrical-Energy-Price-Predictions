@@ -86,7 +86,6 @@ Date,KS MCP (€/MWh)
 - `app.py`: dashboard interaktiv me Streamlit
 - `model.py`: pastrimi i të dhënave + veçoritë + ML + parashikimi
 - `verify.py`: testi i funksionimit pa ndërfaqe
-- `lesson_starter.py`: version i shkurtër për të shpjeguar kodin hap-pas-hapi
 - `demo_data_SIMULUAR.csv`: të dhëna artificiale për ushtrim me CSV
 - `grafik_demo_SIMULUAR.png`: grafik shembull i testimit të modelit
 - `alpex_21_tetor_2026_mostre.csv`: një ditë të dhëna publike ALPEX (nuk mjafton për trajnim)
